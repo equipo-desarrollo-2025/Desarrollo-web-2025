@@ -1,0 +1,198 @@
+.notification-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #fff;
+    border-left: 4px solid #4CAF50;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 16px 24px;
+    border-radius: 4px;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    max-width: 350px;
+    z-index: 9999;
+}
+
+.notification-toast.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.notification-content {
+    color: #333;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+/* Para transiciones suaves */
+.pagination-transition {
+    transition: all 0.3s ease;
+}
+
+/* Sombra más pronunciada al hacer hover */
+.hover\:shadow-md:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+
+
+
+
+
+
+
+
+
+
+.btn {
+    @apply font-bold py-2 px-4 rounded;
+}
+
+.btn-blue {
+    @apply bg-blue-500 text-white hover:bg-blue-700;
+
+}
+
+.btn1 {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+}
+
+.btn-purple {
+    @apply bg-purple-100 text-purple-800;
+}
+.btn {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full;
+}
+
+ .btn-red1 {
+    @apply bg-red-100 text-red-800;
+
+ }
+.btn-green1 {
+    @apply bg-emerald-100 text-emerald-800;
+
+    }
+ .btn-brown {
+     @apply bg-amber-100 text-amber-800;
+
+    }
+
+
+    .btn {
+        @apply font-bold py-2 px-4 rounded;
+    }
+
+    .btn-red {
+        @apply bg-gray-500 text-white hover:bg-red-700;
+    }
+.card {
+    @apply bg-white px-6 py-8 shadow-lg rounded-lg;
+}
+
+    .clickable-row { cursor: pointer; }
+    .clickable-row:hover { background-color: #f3f4f6; }
+
+
+          .clickable-row:hover {
+              background-color: #f8fafc;
+              cursor: pointer;
+          }
+    
+          .filter-section {
+              transition: all 0.3s ease;
+          }
+    
+          .sort-icon {
+              transition: all 0.2s ease;
+          }
+    
+          .sort-icon:hover {
+              transform: scale(1.2);
+          }
+
+          .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+
+          }
+
+
+#search-results {
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 50;
+}
+
+#results-list li {
+    transition: background-color 0.2s;
+}
+
+#results-list li:hover {
+    background-color: #f9fafb;
+}
+
+#search-results {
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-radius: 0.5rem;
+    z-index: 10;
+}
+
+.activity-item {
+    transition: all 0.2s ease;
+}
+
+.activity-item:hover {
+    transform: translateY(-2px);
+}
+/* resources/css/app.css */
+.timeline-item {
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+file-icon {
+    transition: all 0.3s ease;
+}
+
+.file-icon:hover {
+    transform: scale(1.1);
+}
+
+.file-info-card {
+    border-left: 4px solid #4a90e2;
+    transition: all 0.3s ease;
+}
+
+.file-info-card:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.file-preview-container {
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--file-color);
+}
+
+.file-preview-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
